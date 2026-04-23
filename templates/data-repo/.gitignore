@@ -1,0 +1,16 @@
+# Redux: drafts and scratch — exploratory state must never land in commits
+.scratch/
+*.draft.md
+.session-cache/
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+*.swp
+*.swo
+
+# Claude Code local state
+.claude/settings.local.json
